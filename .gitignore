@@ -1,0 +1,24 @@
+# User-provided reference audio and generated speech stay local.
+voice/reference/*
+!voice/reference/README.md
+
+voice/output/*
+!voice/output/README.md
+
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.opus
+*.pth
+*.ckpt
+*.pt
+*.onnx
+*.safetensors
+
+__pycache__/
+*.pyc
+.venv/
+venv/
